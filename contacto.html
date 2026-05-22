@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lobster&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <style>
+            body{
+                font-family: "Arvo", serif;
+            }
+        </style>
+        <h1 style="font-family: 'Arvo'serif;">
+            Contacto y Reservas</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Horarios de Atencion</h2>
+            <table border="1">
+                <tr>
+                    <th>Dia</th>
+                    <th>Horario</th>
+                </tr>
+                <tr>
+                    <td>Lunes a Viernes</td>
+                    <td>12.00 pm - 11:00 pm</td>
+                </tr>
+                <tr>
+                    <td>Sabados y Domingos</td>
+                    <td>11:00 am - 12:00 am</td>
+                </tr>
+            </table>
+        </section>
+        <section>
+            <h2>Formulario de Reservas</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo"required><br><br>
+                <label for="personas">Numeros de personas:</label>
+                <input type="number" id="personas" name="personas" required><br><br>
+                <label for="servicio">Tipo de servicio:</label>
+                <select name="servicio" id="servicio">
+                    <option value=" local">En el local</option>
+                    <option value="delivery">Delivery</option>
+                </select><br><br>
+                <button type="submit">Enviar Reserva</button>
+            <form>
+        </section>
+        <section>
+            <h2>Ubicacion</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7805.985150970661!2d-77.01000139117242!3d-11.975015302536297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c57dabaf12c7%3A0x1c8f958c3a1667a8!2sLittle%20Caesars%20Pizza!5e0!3m2!1ses!2spe!4v1779466036272!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+    <footer>
+        <p>Av. Proceres de la independenia 3111,San juan de Lurigancho - peru</p>
+    </footer>
+</body>
+</html>
